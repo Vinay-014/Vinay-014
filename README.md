@@ -4,9 +4,9 @@
 
 <br/>
 
-**AI-ML Engineer · Multi-Agent Systems · Applied Engineering Architectures**
+**Applied AI-ML Engineer · Multi-Agent Systems · MLOps**
 
-*Production agent systems · Grounded document intelligence · Eval-driven reliability*
+*Production agent infra · Multimodal RAG · Eval-driven reliability*
 
 Tumakuru, India · UTC+05:30 · Open to remote / India full-time
 
